@@ -1,0 +1,15 @@
+- name: Owen Dempsy
+  files:
+    - data/cvs/Owen.pdf
+- name: Fernando Lopez
+  files:
+    - data/cvs/Fernando.pdf
+- name: Giovanna Baldivieso
+  files:
+    - data/cvs/Giovanna.pdf
+- name: Fabian Caihuara
+  files:
+    - data/cvs/Fabian.pdf
+- name: alumno
+  files:
+    - data/cvs/Alumno.pdf
